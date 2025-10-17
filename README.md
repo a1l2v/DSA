@@ -1,5 +1,3 @@
----
-
 ## ⚙️ **Your Plan Specs (Finalized)**
 
 | Item              | Detail                                                             |
